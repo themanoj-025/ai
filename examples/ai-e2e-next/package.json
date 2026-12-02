@@ -21,7 +21,7 @@
     "@ai-sdk/google": "3.0.152",
     "@ai-sdk/google-vertex": "4.0.240",
     "@ai-sdk/groq": "3.0.86",
-    "@ai-sdk/mcp": "1.0.107",
+    "@ai-sdk/mcp": "1.0.108",
     "@ai-sdk/mistral": "3.0.84",
     "@ai-sdk/openai": "3.0.147",
     "@ai-sdk/perplexity": "3.1.15",
