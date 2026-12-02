@@ -1,5 +1,11 @@
 # @ai-sdk/gateway
 
+## 4.0.161
+
+### Patch Changes
+
+- 42a41f2: feat(provider/gateway): add Tako Contents tool
+
 ## 4.0.160
 
 ### Patch Changes
